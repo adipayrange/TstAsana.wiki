@@ -1,6 +1,6 @@
 # PayRange Android App
 
-## Prerequisites:
+### Prerequisites:
 
 debug.keystore:**
 backup ~/.android/debug.keystore file
@@ -8,7 +8,7 @@ Copy <PayRange>/android/debug.keystore to ~/.android/debug.keystore
 Otherwise you will need to generate keys for facebook and g+ SDKs and add them to their respective
 	developer accounts
 
-## Enable Developer Options on Android devices:
+### Enable Developer Options on Android devices:
 - On your phone, go to Settings, if you can't see Developer Options do these steps:
 - System-->About phone
 - Scroll down to the build number and tap it 7 times.  This enabled developer features.
@@ -25,7 +25,7 @@ Otherwise you will need to generate keys for facebook and g+ SDKs and add them t
 ## GitHub:
 https://github.com/PayRange/Android
 
-## Android Environment Setup:
+### Android Environment Setup:
 
 - Clone the PayRange/Android folder from GitHub link
 - The Android sdk can be downloaded from http://developer.android.com/sdk/index.html
@@ -38,7 +38,7 @@ https://github.com/PayRange/Android
 	- Extras/Google Play services
 
 
-## Importing The Project:
+### Importing The Project:
 - Open Eclipse and select a workspace.
 - File-->Import-->General-->Existing Projects into Workspace, click "Next"
 - Browse for root directory and select the directory containing the PayRange repository <PayRangeRepo>/android/ 
@@ -55,12 +55,12 @@ https://github.com/PayRange/Android
 		- ../HotIce
 		
 
-## Building:
+### Building:
 - In the default Eclipse install, the project will automatically build. 
 - Select the PayRange project in Eclipse, and hit the Run button, select Android application.
 - App should install and launch on the phone.
 
 
-## Server configuration:
+### Server configuration:
 -In HotIce.java modify the static variable ENVIRONMENT to Debug, AdHoc, or Production.  
 	Debug points to the staging server and AdHoc and Production points to the live/production server.
