@@ -1,6 +1,6 @@
 # PayRange Android App
 
-###  Prerequisites:###
+###  Prerequisites:
 
 debug.keystore:**
 backup ~/.android/debug.keystore file
